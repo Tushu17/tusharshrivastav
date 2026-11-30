@@ -9,11 +9,19 @@ export interface Skill {
   icon?: string;
 }
 
+export interface ExperienceHighlight {
+  title: string;
+  role?: string;
+  period?: string;
+  description: string[];
+}
+
 export interface Experience {
   company: string;
   role: string;
   period: string;
   description: string[];
+  highlights?: ExperienceHighlight[];
   logo?: string;
 }
 
@@ -123,23 +131,39 @@ I value clarity, ownership, and execution. I prefer shipping fewer things well o
   },
   experience: [
     {
-      company: "Sahindia Tech",
-      role: "Product Developer",
-      period: "11/2023 – 03/2025",
+      company: "Upwork and direct clients",
+      role: "Freelance Product Consultant & Developer",
+      period: "01/2022 – Present",
       description: [
-        "Led end-to-end development and growth of a responsive React-based web application (omegleapp.me⁠), scaling it to 2K concurrent active users through continuous feature optimization",
-        "Built and executed online marketing campaigns and grew a Reddit community to drive user acquisition and engagement.Incorporated real-time user feedback into agile development cycles, improving product functionality, retention, and overall user experience.",
+        "Primary technical point of contact on 70+ projects for international clients: diagnosed issues, explained fixes in plain language, and delivered on deadline with consistent 5-star feedback.",
       ],
-    },
-    {
-      company: "Upwork",
-      role: "Freelance Web-Developer",
-      period: "01/2022 – 10/2023",
-      description: [
-        "Successfully completed 70+ client projects with consistent 5-star positive feedback.",
-        "Acted as primary client contact, translating requirements into deliverables.",
-        "Executed QA testing for performance, functionality, and cross-browser compatibility.",
-        "Maintained strong client relationships.",
+      highlights: [
+        {
+          title: "Productive Playhouse",
+          role: "QA Tester, AI Product Testing",
+          description: [
+            "Built repeatable test scenarios for Gemini summarization and notifications and documented reproducible issues in structured reports.",
+            "Tested Gemini’s notification feature across real usage scenarios, verifying delivery, display and behavior.",
+            "Documented issues in structured feedback to help improve AI product quality.",
+          ],
+        },
+        {
+          title: "omegleapp.me",
+          role: "Developer & Growth Lead",
+          description: [
+            "Built and grew omegleapp.me, a responsive React web application, to 2,000 concurrent active users and 30,000+ total users.",
+            "Incorporated real-time user feedback into agile development cycles, improving functionality, retention and overall user experience.",
+            "Built and ran online marketing campaigns and grew the social media community to drive user acquisition and engagement.",
+          ],
+        },
+        {
+          title: "Expensify",
+          role: "Bug Reporting & Contributions",
+          description: [
+            "Reported 50+ bugs on GitHub Issues with reproduction steps and expected vs. actual behavior; made 10+ contributions.",
+            "Executed QA testing for performance and functionality to ensure results met high standards.",
+          ],
+        },
       ],
     },
   ],
