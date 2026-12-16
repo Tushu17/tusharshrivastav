@@ -148,15 +148,6 @@ I value clarity, ownership, and execution. I prefer shipping fewer things well o
           ],
         },
         {
-          title: "omegleapp.me",
-          role: "Developer & Growth Lead",
-          description: [
-            "Built and grew omegleapp.me, a responsive React web application, to 2,000 concurrent active users and 30,000+ total users.",
-            "Incorporated real-time user feedback into agile development cycles, improving functionality, retention and overall user experience.",
-            "Built and ran online marketing campaigns and grew the social media community to drive user acquisition and engagement.",
-          ],
-        },
-        {
           title: "Expensify",
           role: "Bug Reporting & Contributions",
           description: [
